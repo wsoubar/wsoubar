@@ -51,7 +51,7 @@ Currently focused on applied artificial intelligence, cloud-native solutions and
 | [**Ragnar**](https://github.com/wsoubar/ragnar) | RAG application for document retrieval, local language models, source inspection and response evaluation. | Python · FastAPI · Ollama · React |
 | [**Crypt:It**](https://github.com/wsoubar/crypt-it) | Client-side text encryption for web and terminal, with no runtime dependencies. | TypeScript · Web Crypto API |
 | [**Fintech**](https://github.com/wsoubar/fintech) | Educational digital banking platform with simulated transactions, internal Pix transfers, financial ledgers and security controls. | Java · Spring Boot · PostgreSQL · Kafka |
-| [**Portfolio**](https://github.com/wsoubar/portfolio) | Personal website featuring software projects and professional experience. | React · TypeScript · Vite |
+| [**Jubarte**](https://github.com/wsoubar/jubarte) | Personal finance application with authentication, account management, dashboards and PDF reports. | React · TypeScript · Supabase |
 
 ## Current focus
 
