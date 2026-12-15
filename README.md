@@ -49,7 +49,7 @@ Currently focused on applied artificial intelligence, cloud-native solutions and
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**Ragnar**](https://github.com/wsoubar/ragnar) | RAG application for document retrieval, local language models, source inspection and response evaluation. | Python · FastAPI · Ollama · React |
-| [**Crypt:It**](https://github.com/wsoubar/crypt-it) | Client-side text encryption for web and terminal, with no runtime dependencies. | TypeScript · Web Crypto API |
+| [**Sentinel**](https://github.com/wsoubar/sentinel) | AI incident triage prototype for simulated services, read-only tool selection and evidence-based reporting. | Python · Ollama · SQLite · Docker |
 | [**Fintech**](https://github.com/wsoubar/fintech) | Educational digital banking platform with simulated transactions, internal Pix transfers, financial ledgers and security controls. | Java · Spring Boot · PostgreSQL · Kafka |
 | [**Jubarte**](https://github.com/wsoubar/jubarte) | Personal finance application with authentication, account management, dashboards and PDF reports. | React · TypeScript · Supabase |
 
