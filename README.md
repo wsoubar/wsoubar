@@ -26,6 +26,7 @@ Currently focused on applied artificial intelligence, cloud-native solutions and
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-478A27?style=flat&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-008F83?style=flat&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-17687E?style=flat&logo=react&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-C3002F?style=flat&logo=angular&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6652AE?style=flat&logo=vite&logoColor=white)
 
 **Cloud & Infrastructure**
