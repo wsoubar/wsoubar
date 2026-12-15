@@ -16,7 +16,7 @@ Currently focused on applied artificial intelligence, cloud-native solutions and
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-B54324?style=flat&logoColor=white)
+![Java](https://img.shields.io/badge/%E2%98%95%20Java-B54324?style=flat)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-52667A?style=flat)
